@@ -1,0 +1,1382 @@
+{
+  "format": 1,
+  "description": "Local supplementary zh-CN translations for Factory 1.42.0 overlaid on upstream hxx344/factory-desktop-zh-cn.",
+  "byKey": {
+    "analytics.bugAttribution.settings.title": {
+      "source": "Hosted runs",
+      "target": "托管运行"
+    },
+    "analytics.bugAttribution.settings.description": {
+      "source": "Choose the environment Factory runs bug attribution in and the sources it reads.",
+      "target": "选择 Factory 运行缺陷归因的环境及其读取的来源。"
+    },
+    "analytics.bugAttribution.settings.loading": {
+      "source": "Loading hosted run settings",
+      "target": "正在加载托管运行设置"
+    },
+    "analytics.bugAttribution.settings.loadError": {
+      "source": "Hosted run settings could not be loaded. Try again later.",
+      "target": "无法加载托管运行设置。请稍后再试。"
+    },
+    "analytics.bugAttribution.settings.notSetUp": {
+      "source": "Factory has not set up hosted bug attribution for this organization yet. Contact Factory to get started.",
+      "target": "Factory 尚未为此组织配置托管缺陷归因。请联系 Factory 开始使用。"
+    },
+    "analytics.bugAttribution.settings.environmentDescription": {
+      "source": "The organization environment whose computers run bug attribution.",
+      "target": "用于运行缺陷归因的计算机所属的组织环境。"
+    },
+    "analytics.bugAttribution.settings.chooseEnvironment": {
+      "source": "Choose",
+      "target": "选择"
+    },
+    "analytics.bugAttribution.settings.environmentSaved": {
+      "source": "Environment saved",
+      "target": "环境已保存"
+    },
+    "analytics.bugAttribution.settings.githubIssuesTitle": {
+      "source": "GitHub and GitLab issues",
+      "target": "GitHub 和 GitLab 议题"
+    },
+    "analytics.bugAttribution.settings.sourcesSaved": {
+      "source": "Sources saved",
+      "target": "来源已保存"
+    },
+    "analytics.bugAttribution.settings.linearTeamKeys": {
+      "source": "Linear team keys",
+      "target": "Linear 团队键"
+    },
+    "analytics.bugAttribution.settings.linearTeamKeysHelp": {
+      "source": "Separate keys with commas, such as ENG, MOB.",
+      "target": "请用逗号分隔多个键，例如 ENG, MOB。"
+    },
+    "analytics.bugAttribution.settings.linearAskAdmin": {
+      "source": "Ask an admin to connect Linear to read bugs from Linear tickets.",
+      "target": "请联系管理员连接 Linear，以便从 Linear 工单中读取缺陷。"
+    },
+    "analytics.bugAttribution.settings.sentryOrg": {
+      "source": "Sentry organization",
+      "target": "Sentry 组织"
+    },
+    "analytics.bugAttribution.settings.sentryOrgHelp": {
+      "source": "The slug of the Sentry organization the projects belong to.",
+      "target": "项目所属 Sentry 组织的标识符（slug）。"
+    },
+    "analytics.bugAttribution.settings.sentryOrgRequired": {
+      "source": "Enter the organization the projects belong to.",
+      "target": "请输入项目所属的组织。"
+    },
+    "analytics.bugAttribution.settings.sentryProjects": {
+      "source": "Sentry projects",
+      "target": "Sentry 项目"
+    },
+    "analytics.bugAttribution.settings.sentryProjectsHelp": {
+      "source": "Separate project slugs with commas, such as web, api.",
+      "target": "请用逗号分隔多个项目标识符（slug），例如 web, api。"
+    },
+    "analytics.bugAttribution.settings.connectSentry": {
+      "source": "Connect Sentry",
+      "target": "连接 Sentry"
+    },
+    "analytics.bugAttribution.settings.connectSentryFailed": {
+      "source": "Sentry could not be connected.",
+      "target": "无法连接 Sentry。"
+    },
+    "analytics.bugAttribution.settings.connectSentryPopupBlocked": {
+      "source": "Your browser blocked the Sentry window. Allow pop-ups for this site and try again.",
+      "target": "你的浏览器阻止了 Sentry 弹窗。请允许此站点弹出窗口后重试。"
+    },
+    "analytics.bugAttribution.settings.sourcesDescription": {
+      "source": "Where bug attribution finds bugs. Linear, Sentry and Jira bugs are read from the teams and projects set below.",
+      "target": "缺陷归因查找缺陷的来源。Linear、Sentry 和 Jira 中的缺陷将从下方设置的团队和项目中读取。"
+    },
+    "analytics.bugAttribution.settings.jiraAskAdmin": {
+      "source": "Ask an admin to connect Jira to read bugs from Jira issues.",
+      "target": "请联系管理员连接 Jira，以便从 Jira 议题中读取缺陷。"
+    },
+    "analytics.bugAttribution.settings.linearJiraAskAdmin": {
+      "source": "Ask an admin to connect Linear or Jira to read bugs from their tickets.",
+      "target": "请联系管理员连接 Linear 或 Jira，以便从其工单中读取缺陷。"
+    },
+    "analytics.bugAttribution.settings.jiraProjectKeys": {
+      "source": "Jira project keys",
+      "target": "Jira 项目键"
+    },
+    "analytics.bugAttribution.settings.jiraProjectKeysHelp": {
+      "source": "Separate keys with commas, such as OPS, WEB.",
+      "target": "请用逗号分隔多个键，例如 OPS, WEB。"
+    },
+    "analytics.bugAttribution.settings.scopesTitle": {
+      "source": "Teams and projects",
+      "target": "团队和项目"
+    },
+    "analytics.bugAttribution.settings.scopesDescription": {
+      "source": "The Linear teams, Sentry projects and Jira projects whose bugs are read, for all repositories.",
+      "target": "适用于所有仓库的 Linear 团队、Sentry 项目和 Jira 项目缺陷读取范围。"
+    },
+    "analytics.bugAttribution.settings.scopesNeedConnection": {
+      "source": "Connect Linear, Sentry or Jira to choose the teams and projects bug attribution reads.",
+      "target": "连接 Linear、Sentry 或 Jira 后即可选择缺陷归因读取的团队和项目。"
+    },
+    "analytics.bugAttribution.settings.jiraScopeNotEnabled": {
+      "source": "Org-wide Jira projects are available once Factory enables Jira for bug attribution. Contact Factory to turn it on.",
+      "target": "待 Factory 为缺陷归因启用 Jira 后，即可使用组织级 Jira 项目。请联系 Factory 开启此功能。"
+    },
+    "analytics.bugAttribution.settings.scopesSaved": {
+      "source": "Teams and projects saved",
+      "target": "团队和项目已保存"
+    },
+    "analytics.bugAttribution.settings.ownScopesNote": {
+      "source": "These repositories use their own settings instead:",
+      "target": "以下仓库改为使用各自的独立设置："
+    },
+    "analytics.bugAttribution.settings.ownScopeRepo": {
+      "source": "{{repo}} ({{connectors}})",
+      "target": "{{repo}}（{{connectors}}）"
+    },
+    "analytics2.spendBreakdown.usageMix.title": {
+      "source": "Usage Mix",
+      "target": "用量构成"
+    },
+    "analytics2.spendBreakdown.usageMix.unitNote": {
+      "source": "Amounts are in Factory Credits. 1 Factory Credit = $1.",
+      "target": "金额以 Factory Credits 计。1 Factory Credit = $1。"
+    },
+    "analytics2.spendBreakdown.usageMix.ancillaryUsage": {
+      "source": "Ancillary Usage",
+      "target": "辅助用量"
+    },
+    "analytics2.spendBreakdown.usageMix.listPrice": {
+      "source": "List price",
+      "target": "标价"
+    },
+    "analytics2.spendBreakdown.usageMix.take": {
+      "source": "Take",
+      "target": "抽成"
+    },
+    "analytics2.spendBreakdown.usageMix.rate": {
+      "source": "Rate",
+      "target": "费率"
+    },
+    "analytics2.spendBreakdown.usageMix.ratePerHour": {
+      "source": "{{rate}} per hour",
+      "target": "每小时 {{rate}}"
+    },
+    "analytics2.spendBreakdown.usageMix.subtotal": {
+      "source": "Subtotal",
+      "target": "小计"
+    },
+    "analytics2.spendBreakdown.usageMix.billingLink": {
+      "source": "View your monthly statement in Settings → Billing",
+      "target": "在“设置 → 账单”中查看月度账单"
+    },
+    "analytics2.modelRates.negotiated.afterCredits": {
+      "source": "Overage",
+      "target": "超额部分"
+    },
+    "analytics2.modelRates.otherProducts.rate": {
+      "source": "Rate",
+      "target": "费率"
+    },
+    "analytics2.modelRates.otherProducts.additionalAccountsIncluded": {
+      "source": "Additional accounts (first {{included}} included)",
+      "target": "额外账户（前 {{included}} 个已包含）"
+    },
+    "analytics2.modelRates.otherProducts.perAccountPerYear": {
+      "source": "Per account per year",
+      "target": "每账户每年"
+    },
+    "analytics2.modelRates.otherProducts.notInContract": {
+      "source": "Not in your contract",
+      "target": "不在你的合同范围内"
+    },
+    "automations.createAutomationCoreV2.runOnFactory.automaticApprove": {
+      "source": "Approve low-risk pull requests",
+      "target": "自动批准低风险拉取请求"
+    },
+    "automations.createAutomationCoreV2.runOnFactory.automaticApproveHelperText": {
+      "source": "Droid assesses each pull request's risk and approves it when the risk is low enough and the repository's .factory/review.yaml rules allow it. A later push that no longer qualifies withdraws the approval.",
+      "target": "Droid 会评估每个拉取请求的风险；当风险足够低且仓库的 .factory/review.yaml 规则允许时自动批准。若后续推送不再符合条件，将自动撤销批准。"
+    },
+    "automations.createAutomationCoreV2.runOnFactory.automaticApproveNeedsTrigger": {
+      "source": "Approval needs the {{trigger}} trigger, so a later push can withdraw it.",
+      "target": "自动批准需要启用 {{trigger}} 触发器，以便后续推送不符合条件时可撤销批准。"
+    },
+    "automations.buildAutomationConfigurationRows.gateScript": {
+      "source": "Gate script",
+      "target": "门控脚本"
+    },
+    "common.organizationHome.workstreams.setUp": {
+      "source": "Set up Home",
+      "target": "设置首页"
+    },
+    "common.organizationHome.workstreams.setupHeading": {
+      "source": "Setting up Home. This could take a few minutes.",
+      "target": "正在设置首页，这可能需要几分钟。"
+    },
+    "common.organizationHome.workstreams.setupDelayed": {
+      "source": "Home setup is taking longer than expected.",
+      "target": "首页设置耗时比预期更长。"
+    },
+    "common.organizationHome.workstreams.setupViewer": {
+      "source": "Home isn't set up yet. An organization Owner can set it up.",
+      "target": "首页尚未设置。组织所有者可进行设置。"
+    },
+    "common.organizationHome.workstreams.cloudSyncDisabled": {
+      "source": "Home needs cloud session sync, which is turned off for this organization.",
+      "target": "首页需要开启云端会话同步，但此组织已关闭该功能。"
+    },
+    "common.organizationHome.workstreams.storagePolicyRefused": {
+      "source": "Home isn't available under your organization's storage policy.",
+      "target": "根据你组织的存储策略，首页不可用。"
+    },
+    "common.organizationHome.workstreams.requestError": {
+      "source": "Home setup didn't finish. Try again.",
+      "target": "首页设置未完成，请重试。"
+    },
+    "common.organizationHome.workstreams.turnOnUnavailable": {
+      "source": "Home setup isn't available right now.",
+      "target": "首页设置当前不可用。"
+    },
+    "common.organizationHome.workstreams.loading": {
+      "source": "Loading Home",
+      "target": "正在加载首页"
+    },
+    "common.organizationHome.workstreams.firstListResyncUnavailable": {
+      "source": "Brain can’t resync your workstreams.",
+      "target": "大脑无法重新同步你的工作流。"
+    },
+    "common.organizationHome.workstreams.listErrorTitle": {
+      "source": "Unable to load workstreams",
+      "target": "无法加载工作流"
+    },
+    "common.organizationHome.workstreams.listErrorDescription": {
+      "source": "Your organization's workstreams could not be fetched.",
+      "target": "无法获取你组织的工作流。"
+    },
+    "common.organizationHome.workstreams.accessErrorTitle": {
+      "source": "Unable to load Home",
+      "target": "无法加载首页"
+    },
+    "common.organizationHome.workstreams.accessErrorDescription": {
+      "source": "Reload the page to try again.",
+      "target": "请重新加载页面后重试。"
+    },
+    "common.organizationBrain.settings": {
+      "source": "Brain settings",
+      "target": "大脑设置"
+    },
+    "common.organizationBrain.publishedNeedsAttention": {
+      "source": "Brain needs attention.",
+      "target": "大脑需要关注。"
+    },
+    "common.organizationBrain.publishedChecking": {
+      "source": "Checking Brain status…",
+      "target": "正在检查大脑状态…"
+    },
+    "common.organizationBrain.publishedCheckFailed": {
+      "source": "Couldn’t check Brain status.",
+      "target": "无法检查大脑状态。"
+    },
+    "common.organizationBrain.publishedReady": {
+      "source": "Brain is ready.",
+      "target": "大脑已就绪。"
+    },
+    "common.connectionFailure.computerNotAccessible": {
+      "source": "You don’t have access to wake this computer.",
+      "target": "你没有唤醒此计算机的权限。"
+    },
+    "customize.readOnlyNotice.description": {
+      "source": "You can browse plugins here. To install them, <desktopLink>open the Factory desktop app</desktopLink>, where Droid runs.",
+      "target": "你可以在这里浏览插件。如需安装，请<desktopLink>打开 Factory 桌面应用</desktopLink>，Droid 在其中运行。"
+    },
+    "customize.readOnlyNotice.skills.title": {
+      "source": "Skills need the desktop app",
+      "target": "技能需要桌面应用"
+    },
+    "customize.readOnlyNotice.skills.description": {
+      "source": "To see your skills and turn them on or off, <desktopLink>open the Factory desktop app</desktopLink>.",
+      "target": "如需查看、启用或关闭你的技能，请<desktopLink>打开 Factory 桌面应用</desktopLink>。"
+    },
+    "pullRequestReview.chatFileLinks.clickToShow": {
+      "source": "Click to show in the review",
+      "target": "点击在审查中显示"
+    },
+    "pullRequestReview.chatFileLinks.notChanged": {
+      "source": "{{path}} isn't one of the changed files.",
+      "target": "{{path}} 不在本次变更的文件列表中。"
+    },
+    "pullRequestReview.chatFileLinks.notLoaded": {
+      "source": "{{path}} isn't among the changes loaded so far.",
+      "target": "{{path}} 不在目前已加载的变更中。"
+    },
+    "pullRequestReview.pullRequestReviewWorkspace.pullRequestLoadFailedTitle": {
+      "source": "This pull request couldn't be loaded",
+      "target": "无法加载此拉取请求"
+    },
+    "pullRequestReview.pullRequestReviewWorkspace.pullRequestLoadFailedTitle_gitlab": {
+      "source": "This merge request couldn't be loaded",
+      "target": "无法加载此合并请求"
+    },
+    "sessions.activeSession.errors.failedToSendAnswer": {
+      "source": "Failed to send your answer",
+      "target": "发送回复失败"
+    },
+    "sessions.missionV2PullRequestList.connectNotice.description_one": {
+      "source": "{{count}} merge request has no status. Connecting your account may help.",
+      "target": "{{count}} 个合并请求暂无状态。连接你的账户可能会有所帮助。"
+    },
+    "sessions.missionV2PullRequestList.connectNotice.description_other": {
+      "source": "{{count}} merge requests have no status. Connecting your account may help.",
+      "target": "{{count}} 个合并请求暂无状态。连接你的账户可能会有所帮助。"
+    },
+    "sessions.rightPaneTools.environmentBuildLog": {
+      "source": "Build log",
+      "target": "构建日志"
+    },
+    "settings.environmentSetupChat.computerStarting": {
+      "source": "Starting cloud computer",
+      "target": "正在启动云计算机"
+    },
+    "settings.environmentSetupChat.startFailed": {
+      "source": "Couldn’t start the setup session.",
+      "target": "无法启动设置会话。"
+    },
+    "settings.environmentSetupChat.continueConfirmedShown": {
+      "source": "Confirmed the repository list.",
+      "target": "已确认仓库列表。"
+    },
+    "settings.environmentSetupChat.buildAuthorized": {
+      "source": "The build starts when this setup passes its checks.",
+      "target": "此配置通过检查后将自动开始构建。"
+    },
+    "settings.environmentSetupChat.proposalNeeded": {
+      "source": "There’s no current repository list to confirm.",
+      "target": "当前没有可确认的仓库列表。"
+    },
+    "settings.environmentSetupChat.requestProposal": {
+      "source": "Ask Droid for the list",
+      "target": "让 Droid 提供列表"
+    },
+    "settings.environmentSetupChat.requestProposalMessage": {
+      "source": "Read the current plan and propose its repository list again so I can confirm it.",
+      "target": "请读取当前计划并重新提议仓库列表，以便我确认。"
+    },
+    "settings.environmentSetupChat.messageHeld": {
+      "source": "The repository list changed. Review it, then try again.",
+      "target": "仓库列表已变更。请复核后再重试。"
+    },
+    "settings.environmentSetupChat.unavailableSuggestions": {
+      "source": "Suggested repositories that can’t be selected: {{repositories}}",
+      "target": "以下推荐的仓库无法选择：{{repositories}}"
+    },
+    "settings.environmentSetupChat.unnamedPlan": {
+      "source": "This setup was tested on an older version and can’t be built. Ask Droid for the repository list, confirm it, and let Droid test the setup again.",
+      "target": "此配置是在旧版本上测试的，无法构建。请让 Droid 重新提供仓库列表、确认后重新测试配置。"
+    },
+    "settings.environmentSetupChat.environmentBuild": {
+      "source": "Environment build",
+      "target": "环境构建"
+    },
+    "settings.environmentSetupChat.clonedRepositories": {
+      "source": "Cloned repositories",
+      "target": "已克隆的仓库"
+    },
+    "settings.environmentSetupChat.repositorySetupScript": {
+      "source": "Repository setup script",
+      "target": "仓库初始化脚本"
+    },
+    "settings.environmentSetupChat.viewBuildLog": {
+      "source": "View build log",
+      "target": "查看构建日志"
+    },
+    "settings.environmentSetupChat.startBuild": {
+      "source": "Start build",
+      "target": "开始构建"
+    },
+    "settings.environmentSetupChat.buildNotStarted": {
+      "source": "The build didn’t start automatically. Start it with the settings you authorized.",
+      "target": "构建未能自动启动。请使用你已授权的设置手动启动。"
+    },
+    "settings.environmentSetupChat.diagnoseBuild": {
+      "source": "The {{name}} build {{buildId}} failed. Failure category: {{category}}. Find the cause and propose a fix I can apply in Settings.",
+      "target": "{{name}} 的构建 {{buildId}} 失败。失败类别：{{category}}。请查找原因并提出可在设置中应用的修复方案。"
+    },
+    "settings.environmentSetupChat.diagnoseBuildUnknown": {
+      "source": "The {{name}} build {{buildId}} failed. Find the cause and propose a fix I can apply in Settings.",
+      "target": "{{name}} 的构建 {{buildId}} 失败。请查找原因并提出可在设置中应用的修复方案。"
+    },
+    "settings.environmentSetupChat.projectCheck": {
+      "source": "Run a quick project check: Look for bugs and performance issues, then suggest fixes.",
+      "target": "运行快速项目检查：查找缺陷和性能问题并提出修复建议。"
+    },
+    "settings.environmentSetupChat.detailsNotSaved": {
+      "source": "Couldn’t save the change. Try again.",
+      "target": "无法保存更改，请重试。"
+    },
+    "settings.environmentSetupChat.detailsDescriptionRequired": {
+      "source": "Enter a description, or cancel to keep the current one.",
+      "target": "请输入描述，或取消以保留当前描述。"
+    },
+    "settings.environmentSetupChat.repairBuild": {
+      "source": "The {{name}} build {{buildId}} failed. Failure category: {{category}}. Find the cause, rehearse a corrected setup on a fresh checkout, and prepare a fix I can review and apply here.",
+      "target": "{{name}} 的构建 {{buildId}} 失败。失败类别：{{category}}。请查找原因，在全新检出中演练修正后的配置，并准备一份我可在此审查和应用的修复方案。"
+    },
+    "settings.environmentSetupChat.repairBuildUnknown": {
+      "source": "The {{name}} build {{buildId}} failed. Find the cause, rehearse a corrected setup on a fresh checkout, and prepare a fix I can review and apply here.",
+      "target": "{{name}} 的构建 {{buildId}} 失败。请查找原因，在全新检出中演练修正后的配置，并准备一份我可在此审查和应用的修复方案。"
+    },
+    "settings.environmentSetupChat.sessionExplanation": {
+      "source": "Let's set up a cloud environment. It's a computer with your repositories cloned and dependencies installed, so cloud agents can start work right away.",
+      "target": "让我们来配置一个云环境。它是一台已克隆你的仓库并安装好依赖的计算机，云端智能体可以立即开始工作。"
+    },
+    "settings.environmentSetupChat.sessionQuestion": {
+      "source": "What will you use it for? Describe it in a sentence and I'll suggest repositories, or pick them yourself.",
+      "target": "你打算用它做什么？用一句话描述，我会自动推荐仓库，或者你也可以自行选择。"
+    },
+    "settings.environmentSetupChat.sessionIntroTitle": {
+      "source": "New environment setup",
+      "target": "新建环境配置"
+    },
+    "settings.environmentSetupChat.describePlaceholder": {
+      "source": "Describe what this environment is for",
+      "target": "描述此环境的用途"
+    },
+    "settings.environmentSetupChat.replyPlaceholder": {
+      "source": "Reply to Droid",
+      "target": "回复 Droid"
+    },
+    "settings.environmentSetupChat.sourceControlAsk": {
+      "source": "Connect your own source control account before we start. Environments clone your repositories, so I need access to them first.",
+      "target": "开始前请先连接你的源代码管理账户。环境需要克隆你的仓库，因此我需要先获得访问权限。"
+    },
+    "settings.environmentSetupChat.sourceControlNext": {
+      "source": "Connect it under Code Providers, then come back to this chat. Setup starts once it’s connected.",
+      "target": "请在“代码托管平台”中完成连接，然后返回此对话。连接成功后将自动开始配置。"
+    },
+    "settings.environmentSetupChat.sourceControlAskManager": {
+      "source": "Ask a manager to connect it under Code Providers. Setup starts once it’s connected.",
+      "target": "请联系管理员在“代码托管平台”中完成连接。连接成功后将自动开始配置。"
+    },
+    "settings.auditLogSettings.summary.orgInstructionsSet": {
+      "source": "Set org instructions (revision {{revision}})",
+      "target": "已设置组织指令（修订版 {{revision}}）"
+    },
+    "settings.auditLogSettings.summary.orgInstructionsReplaced": {
+      "source": "Replaced org instructions (revision {{revision}})",
+      "target": "已替换组织指令（修订版 {{revision}}）"
+    },
+    "settings.auditLogSettings.summary.orgInstructionsCleared": {
+      "source": "Cleared org instructions",
+      "target": "已清除组织指令"
+    },
+    "settings.constants.auditEventType.orgInstructionsChange": {
+      "source": "Org instructions changed",
+      "target": "组织指令已变更"
+    },
+    "settings.workstreamAgentChoicesSection.title": {
+      "source": "Agent choices",
+      "target": "智能体选择"
+    },
+    "settings.workstreamAgentChoicesSection.description": {
+      "source": "Check the models and custom droids the orchestrator can pick when spawning agents. With none checked, it can pick any of them, including ones added later. Applies to workstreams on this computer starting on the next turn.",
+      "target": "勾选编排器在派生智能体时可选用的模型和自定义 Droid。若全部不选，则可选用任意项（包括后续新增的项）。自下一轮起应用于本机上的工作流。"
+    },
+    "settings.workstreamAgentChoicesSection.allowed": {
+      "source": "Allowed models and droids",
+      "target": "允许的模型和 Droid"
+    },
+    "settings.workstreamAgentChoicesSection.summaryAll": {
+      "source": "All models and droids",
+      "target": "所有模型和 Droid"
+    },
+    "settings.workstreamAgentChoicesSection.search": {
+      "source": "Search models and droids",
+      "target": "搜索模型和 Droid"
+    },
+    "settings.workstreamAgentChoicesSection.droids": {
+      "source": "Custom droids",
+      "target": "自定义 Droid"
+    },
+    "settings.workstreamAgentChoicesSection.unavailable": {
+      "source": "Not available here",
+      "target": "此处不可用"
+    },
+    "settings.workstreamAgentChoicesSection.unavailableNote": {
+      "source": "These aren't available here. They stay in your list until you remove them.",
+      "target": "这些选项在此处不可用。它们会保留在你的列表中，直到你将其移除。"
+    },
+    "settings.workstreamAgentChoicesSection.loading": {
+      "source": "Loading agent choices…",
+      "target": "正在加载智能体选择…"
+    },
+    "settings.workstreamAgentChoicesSection.loadFailed": {
+      "source": "Couldn't list models and droids: {{error}}",
+      "target": "无法列出模型和 Droid：{{error}}"
+    },
+    "settings.workstreamAgentChoicesSection.loadFailedFallback": {
+      "source": "Couldn't list models and droids.",
+      "target": "无法列出模型和 Droid。"
+    },
+    "settings.workstreamAgentChoicesSection.saveFailed": {
+      "source": "Couldn't save your agent choices. Try again.",
+      "target": "无法保存你的智能体选择，请重试。"
+    },
+    "settings.serviceAccountGitCredentialsModal.gitlabBotUserChanged": {
+      "source": "{{provider}} token replaced. It belongs to a different GitLab bot user than the previous token, so Droid will not recognize the previous bot's reviews. Open merge requests may be reviewed again in full on their next review, with a second summary note and earlier findings posted again as new threads. To keep the same bot user, rotate the existing token in GitLab instead of creating a new one, or use a token of a dedicated bot user account.",
+      "target": "{{provider}} 令牌已替换。新令牌属于与之前不同的 GitLab 机器人用户，因此 Droid 将无法识别原机器人之前的审查记录。未关闭的合并请求在下次审查时可能会被重新完整审查，并发布第二条汇总备注，同时将先前的发现作为新讨论帖重新发表。如需保持同一机器人用户，请在 GitLab 中轮换现有令牌而非创建新令牌，或使用专用机器人账户的令牌。"
+    },
+    "validation.repositoryPage.back": {
+      "source": "Back to Validation",
+      "target": "返回验证"
+    },
+    "validation.settings.comingSoonDescription": {
+      "source": "You'll pick repositories and turn on code review, security review, risk assessment and auto-merge here.",
+      "target": "你将能够在此选择仓库，并开启代码审查、安全审查、风险评估与自动合并。"
+    },
+    "components.automations.automationQaSetup.unavailable.repositoriesHidden": {
+      "source": "You can't open the repositories this automation runs on, so a secret saved here can't be limited to them. Ask someone who can open them to save the test-login secrets.",
+      "target": "你无法访问此自动化所运行的仓库，因此此处保存的密钥无法限定于这些仓库。请联系有访问权限的成员保存测试登录密钥。"
+    },
+    "components.automations.automationPanePrompt.copyGateScript": {
+      "source": "Copy gate script",
+      "target": "复制门控脚本"
+    },
+    "components.chat.environmentRepositoriesProposal.fromBase_one": {
+      "source": "{{formattedCount}} from your org",
+      "target": "{{formattedCount}} 个来自你的组织"
+    },
+    "components.chat.environmentRepositoriesProposal.fromBase_other": {
+      "source": "{{formattedCount}} from your org",
+      "target": "{{formattedCount}} 个来自你的组织"
+    },
+    "components.chat.environmentRepositoriesProposal.suggestedCount_one": {
+      "source": "{{formattedCount}} suggested",
+      "target": "已推荐 {{formattedCount}} 个"
+    },
+    "components.chat.environmentRepositoriesProposal.suggestedCount_other": {
+      "source": "{{formattedCount}} suggested",
+      "target": "已推荐 {{formattedCount}} 个"
+    },
+    "components.chat.environmentRepositoriesProposal.empty": {
+      "source": "No repositories. Droid sets up tools for the Environment only.",
+      "target": "无仓库。Droid 将仅为此环境配置工具。"
+    },
+    "components.chat.environmentRepositoriesProposal.noSuggestions": {
+      "source": "Droid suggested no repositories.",
+      "target": "Droid 未推荐任何仓库。"
+    },
+    "components.chat.environmentRepositoriesProposal.noneSelected": {
+      "source": "No repositories selected.",
+      "target": "未选择任何仓库。"
+    },
+    "components.chat.environmentRepositoriesProposal.inheritedCount_one": {
+      "source": "{{formattedCount}} default repository from the base Environment is also included.",
+      "target": "同时包含来自基础环境的 {{formattedCount}} 个默认仓库。"
+    },
+    "components.chat.environmentRepositoriesProposal.inheritedCount_other": {
+      "source": "{{formattedCount}} default repositories from the base Environment are also included.",
+      "target": "同时包含来自基础环境的 {{formattedCount}} 个默认仓库。"
+    },
+    "components.chat.environmentRepositoriesProposal.searchPlaceholder_one": {
+      "source": "Search {{formattedCount}} repository",
+      "target": "搜索 {{formattedCount}} 个仓库"
+    },
+    "components.chat.environmentRepositoriesProposal.searchPlaceholder_other": {
+      "source": "Search {{formattedCount}} repositories",
+      "target": "搜索 {{formattedCount}} 个仓库"
+    },
+    "components.chat.environmentRepositoriesProposal.orgDefault": {
+      "source": "org default · always included",
+      "target": "组织默认 · 始终包含"
+    },
+    "components.chat.environmentRepositoriesProposal.setupHint": {
+      "source": "Droid sets up after you confirm.",
+      "target": "确认后 Droid 将开始配置。"
+    },
+    "components.chat.environmentRepositoriesProposal.setupAndBuildHint": {
+      "source": "Droid sets up and builds the environment after you confirm.",
+      "target": "确认后 Droid 将配置并构建该环境。"
+    },
+    "components.chat.environmentRepositoriesProposal.closeWarning": {
+      "source": "A new message closes this card.",
+      "target": "发送新消息将关闭此卡片。"
+    },
+    "components.chat.environmentRepositoriesProposal.buildConsent": {
+      "source": "After you confirm, Factory automatically builds the Environment when checks pass.",
+      "target": "确认后，检查通过时 Factory 将自动构建该环境。"
+    },
+    "components.chat.environmentRepositoriesProposal.buildTermsPrivate": {
+      "source": "Only you can use the Environment.",
+      "target": "仅你可以使用此环境。"
+    },
+    "components.chat.environmentRepositoriesProposal.buildTermsOrganization": {
+      "source": "Anyone in your organization with access to these repositories can use the Environment.",
+      "target": "组织内拥有这些仓库访问权限的成员均可使用此环境。"
+    },
+    "components.chat.environmentRepositoriesProposal.buildAccessOrganization": {
+      "source": "Org members with repository access can use it.",
+      "target": "拥有仓库访问权限的组织成员可使用。"
+    },
+    "components.chat.environmentRepositoriesProposal.buildDetails": {
+      "source": "Build and access details",
+      "target": "构建与访问详情"
+    },
+    "components.chat.environmentRepositoriesProposal.confirm": {
+      "source": "Confirm repositories",
+      "target": "确认仓库"
+    },
+    "components.chat.environmentRepositoriesProposal.confirmNone": {
+      "source": "Confirm no repositories",
+      "target": "确认不含仓库"
+    },
+    "components.chat.environmentRepositoriesProposal.confirming": {
+      "source": "Confirming…",
+      "target": "正在确认…"
+    },
+    "components.chat.environmentRepositoriesProposal.confirmedReceipt_one": {
+      "source": "You confirmed {{formattedCount}} repository.",
+      "target": "你已确认 {{formattedCount}} 个仓库。"
+    },
+    "components.chat.environmentRepositoriesProposal.confirmedReceipt_other": {
+      "source": "You confirmed {{formattedCount}} repositories.",
+      "target": "你已确认 {{formattedCount}} 个仓库。"
+    },
+    "components.chat.environmentRepositoriesProposal.confirmedReceiptWithBase_one": {
+      "source": "You confirmed {{formattedCount}} repository, including {{formattedBaseCount}} from the base Environment.",
+      "target": "你已确认 {{formattedCount}} 个仓库，其中 {{formattedBaseCount}} 个来自基础环境。"
+    },
+    "components.chat.environmentRepositoriesProposal.confirmedReceiptWithBase_other": {
+      "source": "You confirmed {{formattedCount}} repositories, including {{formattedBaseCount}} from the base Environment.",
+      "target": "你已确认 {{formattedCount}} 个仓库，其中 {{formattedBaseCount}} 个来自基础环境。"
+    },
+    "components.chat.environmentRepositoriesProposal.superseded": {
+      "source": "Updated below",
+      "target": "已在下方更新"
+    },
+    "components.chat.environmentRepositoriesProposal.invalidated": {
+      "source": "Closed by a newer message.",
+      "target": "已被较新消息关闭。"
+    },
+    "components.chat.environmentRepositoriesProposal.outdated": {
+      "source": "This proposal is no longer current. Message Droid for a new one.",
+      "target": "此提议已过时。请向 Droid 发消息获取新提议。"
+    },
+    "components.chat.environmentSetupSummary.title": {
+      "source": "Environment summary",
+      "target": "环境摘要"
+    },
+    "components.chat.environmentSetupSummary.investigating_one": {
+      "source": "Investigating {{count}} repository",
+      "target": "正在调研 {{count}} 个仓库"
+    },
+    "components.chat.environmentSetupSummary.investigating_other": {
+      "source": "Investigating {{count}} repositories",
+      "target": "正在调研 {{count}} 个仓库"
+    },
+    "components.chat.environmentSetupSummary.checkingSetup": {
+      "source": "Checking setup",
+      "target": "正在检查配置"
+    },
+    "components.chat.environmentSetupSummary.checkingSetupFor_one": {
+      "source": "Checking setup for {{count}} repository",
+      "target": "正在检查 {{count}} 个仓库的配置"
+    },
+    "components.chat.environmentSetupSummary.checkingSetupFor_other": {
+      "source": "Checking setup for {{count}} repositories",
+      "target": "正在检查 {{count}} 个仓库的配置"
+    },
+    "components.chat.environmentSetupSummary.startBuildHint": {
+      "source": "Open Build details to review and start the build.",
+      "target": "打开“构建详情”进行复核并开始构建。"
+    },
+    "components.chat.environmentSetupSummary.submittingHint": {
+      "source": "Saving this name and summary…",
+      "target": "正在保存名称和摘要…"
+    },
+    "components.chat.environmentSetupSummary.buildDetails": {
+      "source": "Build details",
+      "target": "构建详情"
+    },
+    "components.chat.environmentSetupSummary.approvedHint": {
+      "source": "The Environment builds under this name.",
+      "target": "将以此名称构建环境。"
+    },
+    "components.chat.environmentSetupSummary.buildingHint": {
+      "source": "The Environment is building. This card shows when it is ready.",
+      "target": "环境正在构建中。就绪后此卡片会自动更新。"
+    },
+    "components.chat.environmentSetupSummary.buildingElapsed": {
+      "source": "{{time}} elapsed",
+      "target": "已用时 {{time}}"
+    },
+    "components.chat.environmentSetupSummary.queuedHint": {
+      "source": "waiting to start",
+      "target": "等待开始"
+    },
+    "components.chat.environmentSetupSummary.readyHint": {
+      "source": "New sessions start from this Environment. This chat stays on the setup Computer.",
+      "target": "新会话将从此环境启动。当前对话仍保留在配置计算机上。"
+    },
+    "components.chat.environmentSetupSummary.readyBuildDuration": {
+      "source": "built in {{time}}",
+      "target": "构建耗时 {{time}}"
+    },
+    "components.chat.environmentSetupSummary.readyReceipt": {
+      "source": "{{name}} is ready",
+      "target": "{{name}} 已就绪"
+    },
+    "components.chat.environmentSetupSummary.readyReceiptDuration": {
+      "source": "{{name}} is ready · {{time}}",
+      "target": "{{name}} 已就绪 · {{time}}"
+    },
+    "components.chat.environmentSetupSummary.allSet": {
+      "source": "You’re all set. {{name}} is ready, and new cloud sessions can use it.",
+      "target": "一切就绪。{{name}} 已可用，新的云端会话现在可以使用它。"
+    },
+    "components.chat.environmentSetupSummary.buildFailedHint": {
+      "source": "The build failed. Edit the setup in Settings and rebuild.",
+      "target": "构建失败。请在设置中修改配置后重新构建。"
+    },
+    "components.chat.environmentSetupSummary.buildFailedCategory": {
+      "source": "The build failed ({{category}}). Edit the setup in Settings and rebuild.",
+      "target": "构建失败（{{category}}）。请在设置中修改配置后重新构建。"
+    },
+    "components.chat.environmentSetupSummary.diagnose": {
+      "source": "Ask Droid to diagnose",
+      "target": "让 Droid 诊断"
+    },
+    "components.chat.environmentSetupSummary.buildUnconfirmed": {
+      "source": "Can’t confirm this build.",
+      "target": "无法确认此构建。"
+    },
+    "components.chat.environmentSetupSummary.superseded": {
+      "source": "This test is out of date. Check the latest setup.",
+      "target": "此测试已过时，请查看最新配置。"
+    },
+    "components.chat.environmentSetupNextSteps.question": {
+      "source": "Where should I help next?",
+      "target": "接下来我可以在哪些方面提供帮助？"
+    },
+    "components.chat.environmentSetupNextSteps.hint": {
+      "source": "Each runs right here in this session.",
+      "target": "每项都将直接在此会话中运行。"
+    },
+    "components.chat.environmentSetupNextSteps.suggestions": {
+      "source": "Suggested next steps",
+      "target": "建议的后续步骤"
+    },
+    "components.chat.environmentSetupNextSteps.ownAnswer": {
+      "source": "Or type your own answer",
+      "target": "或输入你自己的想法"
+    },
+    "components.chat.environmentSetupNextSteps.editAsk": {
+      "source": "One last thing: I named it {{name}}. <edit>Change the name or description</edit> so teammates know what it’s for. Otherwise you’re done.",
+      "target": "最后一步：我将其命名为 {{name}}。你可以<edit>修改名称或描述</edit>以便队友了解用途，否则配置即已完成。"
+    },
+    "components.chat.environmentSetupNextSteps.editAskBuilding": {
+      "source": "One last thing: I named it {{name}}. <edit>Change the name or description</edit> so teammates know what it’s for.",
+      "target": "最后一步：我将其命名为 {{name}}。你可以<edit>修改名称或描述</edit>以便队友了解用途。"
+    },
+    "components.chat.environmentSetupNextSteps.descriptionHint": {
+      "source": "One short sentence.",
+      "target": "一句简短说明。"
+    },
+    "components.chat.environmentSetupRepair.title": {
+      "source": "Proposed fix",
+      "target": "建议修复"
+    },
+    "components.chat.environmentSetupRepair.rehearsed": {
+      "source": "Rehearsed",
+      "target": "已演练"
+    },
+    "components.chat.environmentSetupRepair.check": {
+      "source": "Check for {{repository}}",
+      "target": "检查 {{repository}}"
+    },
+    "components.chat.environmentSetupRepair.apply": {
+      "source": "Apply fix and rebuild",
+      "target": "应用修复并重新构建"
+    },
+    "components.chat.environmentSetupRepair.checkingHint": {
+      "source": "Checking the Environment…",
+      "target": "正在检查环境…"
+    },
+    "components.chat.environmentSetupRepair.offeredHint": {
+      "source": "Droid ran this setup and its checks on a fresh checkout of each repository. Applying it replaces the Environment’s setup and starts a new build.",
+      "target": "Droid 已在各仓库的全新检出中运行此配置及检查。应用后将替换当前环境配置并开始新的构建。"
+    },
+    "components.chat.environmentSetupRepair.appliedHint": {
+      "source": "This fix was applied. The Environment summary shows the new build.",
+      "target": "已应用此修复。环境摘要中会显示新的构建进度。"
+    },
+    "components.chat.environmentSetupRepair.outdatedHint": {
+      "source": "The Environment changed after this fix was prepared, so it can’t be applied here.",
+      "target": "此修复准备好之后环境发生了变更，因此无法在此应用。"
+    },
+    "components.chat.environmentSetupRepair.supersededHint": {
+      "source": "A newer fix replaced this one.",
+      "target": "已有更新的修复取代了此项。"
+    },
+    "components.chat.environmentSetupRepair.readOnlyHint": {
+      "source": "This fix can’t be applied from here.",
+      "target": "无法从此处应用此修复。"
+    },
+    "components.chat.environmentSetupRepair.applyFailed": {
+      "source": "Couldn’t apply the fix. Try again, or edit the setup in Settings.",
+      "target": "无法应用修复。请重试，或在设置中手动修改配置。"
+    },
+    "components.chat.skillBrowserModal.footnotes": {
+      "source": "Footnotes",
+      "target": "脚注"
+    },
+    "components.chat.skillBrowserModal.backToReference": {
+      "source": "Back to reference {{reference}}",
+      "target": "返回引用 {{reference}}"
+    },
+    "components.chat.skillsBrowser.skillNoLongerOnComputer": {
+      "source": "This skill is no longer on this computer.",
+      "target": "此技能已不在本机上。"
+    },
+    "components.chat.sessionEnvironmentPanel.pullRequestWithReference": {
+      "source": "Pull request {{reference}}",
+      "target": "拉取请求 {{reference}}"
+    },
+    "components.chat.sessionEnvironmentPanel.pullRequestWithReference_gitlab": {
+      "source": "Merge request {{reference}}",
+      "target": "合并请求 {{reference}}"
+    },
+    "components.chat.environmentSetupSearchTool.searching": {
+      "source": "Searching accessible repositories",
+      "target": "正在搜索可访问的仓库"
+    },
+    "components.chat.environmentSetupSearchTool.searched": {
+      "source": "Searched accessible repositories",
+      "target": "已搜索可访问的仓库"
+    },
+    "components.customize.skills.sections.yours": {
+      "source": "Yours",
+      "target": "我的"
+    },
+    "components.customize.skills.sections.plugins": {
+      "source": "From plugins",
+      "target": "来自插件"
+    },
+    "components.customize.skills.sections.links": {
+      "source": "From links",
+      "target": "来自链接"
+    },
+    "components.customize.skills.sharedBy": {
+      "source": "Shared by {{name}}",
+      "target": "由 {{name}} 分享"
+    },
+    "components.customize.skills.sharedFromLink": {
+      "source": "Added from a share link",
+      "target": "通过分享链接添加"
+    },
+    "components.customize.skills.status.locked": {
+      "source": "Turned off by your organization",
+      "target": "已被你的组织关闭"
+    },
+    "components.customize.skills.copyMarkdown": {
+      "source": "Copy Markdown",
+      "target": "复制 Markdown"
+    },
+    "components.customize.skills.copyFailed": {
+      "source": "Couldn't copy",
+      "target": "复制失败"
+    },
+    "components.customize.skills.lockReason.org": {
+      "source": "Your organization turned this skill off.",
+      "target": "你的组织已关闭此技能。"
+    },
+    "components.customize.skills.lockReason.frontmatter": {
+      "source": "This skill's SKILL.md turns it off. Edit the file to turn it on.",
+      "target": "此技能的 SKILL.md 将其设为关闭状态。编辑该文件即可启用。"
+    },
+    "components.customize.skills.lockReason.invalidFrontmatter": {
+      "source": "Droid can't load this skill until its SKILL.md frontmatter is fixed.",
+      "target": "修复其 SKILL.md 的 frontmatter 后，Droid 才能加载此技能。"
+    },
+    "components.customize.skills.turnOnFailed": {
+      "source": "Couldn't turn this skill on. Try again.",
+      "target": "无法启用此技能，请重试。"
+    },
+    "components.customize.skills.turnOffFailed": {
+      "source": "Couldn't turn this skill off. Try again.",
+      "target": "无法关闭此技能，请重试。"
+    },
+    "components.customize.skills.turnOnFailedNamed": {
+      "source": "Couldn't turn {{name}} on. Try again.",
+      "target": "无法启用 {{name}}，请重试。"
+    },
+    "components.customize.skills.turnOffFailedNamed": {
+      "source": "Couldn't turn {{name}} off. Try again.",
+      "target": "无法关闭 {{name}}，请重试。"
+    },
+    "components.customize.skills.loading": {
+      "source": "Loading skills",
+      "target": "正在加载技能"
+    },
+    "components.customize.skills.empty.title": {
+      "source": "No skills yet",
+      "target": "暂无技能"
+    },
+    "components.customize.skills.empty.description": {
+      "source": "Add a skill to {{folder}}, or install a plugin that comes with skills.",
+      "target": "在 {{folder}} 中添加技能，或安装附带技能的插件。"
+    },
+    "components.customize.skills.empty.descriptionNoFolder": {
+      "source": "Add a skill to your personal skills folder, or install a plugin that comes with skills.",
+      "target": "在你的个人技能文件夹中添加技能，或安装附带技能的插件。"
+    },
+    "components.customize.skills.noMatches": {
+      "source": "No skills match “{{query}}”",
+      "target": "没有匹配“{{query}}”的技能"
+    },
+    "components.customize.skills.readOnly.title": {
+      "source": "Skills appear when Droid is running",
+      "target": "Droid 运行时将显示技能"
+    },
+    "components.customize.skills.readOnly.description": {
+      "source": "Skills are files on your computer, so Droid has to run there to list them.",
+      "target": "技能是本机上的文件，因此需要 Droid 在本机运行时才能列出。"
+    },
+    "components.customize.skills.unavailable.title": {
+      "source": "This version of Droid can't list skills here",
+      "target": "此版本的 Droid 无法在此列出技能"
+    },
+    "components.customize.skills.unavailable.description": {
+      "source": "Update the Factory app to see your skills without opening a session.",
+      "target": "更新 Factory 应用后，无需打开会话即可查看技能。"
+    },
+    "components.customize.skills.disconnected.title": {
+      "source": "Can't reach Droid on this computer",
+      "target": "无法连接本机上的 Droid"
+    },
+    "components.customize.skills.disconnected.description": {
+      "source": "Restart the Factory app to see your skills.",
+      "target": "请重启 Factory 应用以查看你的技能。"
+    },
+    "components.customize.skills.failed.title": {
+      "source": "Couldn't load your skills",
+      "target": "无法加载你的技能"
+    },
+    "components.customize.skills.failed.description": {
+      "source": "Droid didn't return your skills.",
+      "target": "Droid 未返回你的技能列表。"
+    },
+    "components.customize.skills.refreshFailed.title": {
+      "source": "Couldn't refresh your skills",
+      "target": "无法刷新你的技能"
+    },
+    "components.customize.skills.refreshFailed.description": {
+      "source": "What you see here may be out of date.",
+      "target": "此处显示的内容可能不是最新的。"
+    },
+    "components.customize.skills.detailRefreshFailed.title": {
+      "source": "Couldn't refresh this skill",
+      "target": "无法刷新此技能"
+    },
+    "components.customize.skills.detailRefreshFailed.description": {
+      "source": "What you see here may be out of date. You can change or try it once it refreshes.",
+      "target": "此处显示的内容可能不是最新的。刷新完成后即可修改或试用。"
+    },
+    "components.customize.skills.scrollableTable": {
+      "source": "Scrollable table",
+      "target": "可滚动表格"
+    },
+    "components.homeWorkstreamsTable.table": {
+      "source": "Organization workstreams",
+      "target": "组织工作流"
+    },
+    "components.homeWorkstreamsTable.topics": {
+      "source": "Topics",
+      "target": "主题"
+    },
+    "components.homeWorkstreamsTable.topic": {
+      "source": "Topic",
+      "target": "主题"
+    },
+    "components.homeWorkstreamsTable.cost": {
+      "source": "Cost (FSC)",
+      "target": "费用（FSC）"
+    },
+    "components.homeWorkstreamsTable.costPeriod": {
+      "source": "Cost period",
+      "target": "费用周期"
+    },
+    "components.homeWorkstreamsTable.selectedPeriod": {
+      "source": "Cost period: {{period}}",
+      "target": "费用周期：{{period}}"
+    },
+    "components.homeWorkstreamsTable.lifetime": {
+      "source": "Lifetime",
+      "target": "累计全部"
+    },
+    "components.homeWorkstreamsTable.snapshotUpdated": {
+      "source": "List updated {{date}}",
+      "target": "列表更新于 {{date}}"
+    },
+    "components.homeWorkstreamsTable.searchByTitle": {
+      "source": "Search workstreams by title",
+      "target": "按标题搜索工作流"
+    },
+    "components.homeWorkstreamsTable.resync": {
+      "source": "Resync",
+      "target": "重新同步"
+    },
+    "components.homeWorkstreamsTable.resyncAccepted": {
+      "source": "Resync requested.",
+      "target": "已请求重新同步。"
+    },
+    "components.homeWorkstreamsTable.resyncOffline": {
+      "source": "You’re offline. Reconnect to request a resync.",
+      "target": "你当前处于离线状态。重新联网后即可请求重新同步。"
+    },
+    "components.homeWorkstreamsTable.resyncUnavailable": {
+      "source": "Brain can’t resync this list.",
+      "target": "大脑无法重新同步此列表。"
+    },
+    "components.homeWorkstreamsTable.resyncFailed": {
+      "source": "Could not request a resync. Try again.",
+      "target": "无法请求重新同步，请重试。"
+    },
+    "components.homeWorkstreamsTable.resyncNotReady": {
+      "source": "Brain isn’t ready to resync.",
+      "target": "大脑尚未准备好重新同步。"
+    },
+    "components.homeWorkstreamsTable.emptyDescription": {
+      "source": "Shared workstreams appear here after Brain's next update.",
+      "target": "大脑下次更新后，共享工作流将显示在此处。"
+    },
+    "components.homeWorkstreamsTable.noMatches": {
+      "source": "No workstreams match these filters",
+      "target": "没有符合筛选条件的工作流"
+    },
+    "components.homeWorkstreamsTable.noMatchesDescription": {
+      "source": "Clear the filters to see all workstreams.",
+      "target": "清除筛选条件以查看所有工作流。"
+    },
+    "components.homeWorkstreamsTable.inferred": {
+      "source": "Inferred",
+      "target": "推测"
+    },
+    "components.homeWorkstreamsTable.actualTitle": {
+      "source": "Actual: {{title}}",
+      "target": "实际：{{title}}"
+    },
+    "components.homeWorkstreamsTable.ownerUnavailable": {
+      "source": "Owner unavailable",
+      "target": "负责人不可用"
+    },
+    "components.homeWorkstreamsTable.membersUnavailable": {
+      "source": "Members unavailable",
+      "target": "成员不可用"
+    },
+    "components.homeWorkstreamsTable.membersTruncated": {
+      "source": "Member list is incomplete",
+      "target": "成员列表不完整"
+    },
+    "components.homeWorkstreamsTable.noMembers": {
+      "source": "No verified members",
+      "target": "暂无已验证成员"
+    },
+    "components.homeWorkstreamsTable.noTopics": {
+      "source": "No topics",
+      "target": "暂无主题"
+    },
+    "components.homeWorkstreamsTable.moreTopics_one": {
+      "source": "{{number}} more topic: {{topics}}",
+      "target": "另外 {{number}} 个主题：{{topics}}"
+    },
+    "components.homeWorkstreamsTable.moreTopics_other": {
+      "source": "{{number}} more topics: {{topics}}",
+      "target": "另外 {{number}} 个主题：{{topics}}"
+    },
+    "components.homeWorkstreamsTable.unknownCost": {
+      "source": "Cost unknown",
+      "target": "费用未知"
+    },
+    "components.homeWorkstreamsTable.viewDetails": {
+      "source": "View details for {{title}}",
+      "target": "查看 {{title}} 的详情"
+    },
+    "components.homeWorkstreamsTable.notClassifiedYet": {
+      "source": "Not classified yet",
+      "target": "尚未分类"
+    },
+    "components.homeWorkstreamsTable.categoryNames.reliability": {
+      "source": "Reliability",
+      "target": "可靠性"
+    },
+    "components.homeWorkstreamsTable.categoryNames.developer-tooling": {
+      "source": "Developer tooling",
+      "target": "开发工具"
+    },
+    "components.homeWorkstreamsTable.categoryNames.infrastructure": {
+      "source": "Infrastructure",
+      "target": "基础设施"
+    },
+    "components.homeWorkstreamsTable.categoryNames.product-engineering": {
+      "source": "Product engineering",
+      "target": "产品工程"
+    },
+    "components.homeWorkstreamsTable.categoryNames.backend": {
+      "source": "Backend",
+      "target": "后端"
+    },
+    "components.homeWorkstreamsTable.categoryNames.ai-and-machine-learning": {
+      "source": "AI and machine learning",
+      "target": "AI 与机器学习"
+    },
+    "components.homeWorkstreamsTable.categoryNames.models-and-prompts": {
+      "source": "Models and prompts",
+      "target": "模型与提示词"
+    },
+    "components.homeWorkstreamsTable.categoryNames.evaluation": {
+      "source": "Evaluation",
+      "target": "评测"
+    },
+    "components.homeWorkstreamsTable.categoryNames.roadmap": {
+      "source": "Roadmap",
+      "target": "路线图"
+    },
+    "components.homeWorkstreamsTable.categoryNames.metrics": {
+      "source": "Metrics",
+      "target": "指标"
+    },
+    "components.homeWorkstreamsTable.categoryNames.discovery": {
+      "source": "Discovery",
+      "target": "需求探索"
+    },
+    "components.homeWorkstreamsTable.categoryNames.product-design": {
+      "source": "Product design",
+      "target": "产品设计"
+    },
+    "components.homeWorkstreamsTable.categoryNames.flows": {
+      "source": "Flows",
+      "target": "交互流程"
+    },
+    "components.homeWorkstreamsTable.categoryNames.prototypes": {
+      "source": "Prototypes",
+      "target": "原型"
+    },
+    "components.homeWorkstreamsTable.categoryNames.design-systems": {
+      "source": "Design systems",
+      "target": "设计系统"
+    },
+    "components.homeWorkstreamsTable.categoryNames.brand-design": {
+      "source": "Brand design",
+      "target": "品牌设计"
+    },
+    "components.homeWorkstreamsTable.categoryNames.content-design": {
+      "source": "Content design",
+      "target": "内容设计"
+    },
+    "components.homeWorkstreamsTable.categoryNames.reporting": {
+      "source": "Reporting",
+      "target": "报表"
+    },
+    "components.homeWorkstreamsTable.categoryNames.analysis": {
+      "source": "Analysis",
+      "target": "数据分析"
+    },
+    "components.homeWorkstreamsTable.categoryNames.data-engineering": {
+      "source": "Data engineering",
+      "target": "数据工程"
+    },
+    "components.homeWorkstreamsTable.categoryNames.pipelines": {
+      "source": "Pipelines",
+      "target": "数据管道"
+    },
+    "components.homeWorkstreamsTable.categoryNames.data-modeling": {
+      "source": "Data modeling",
+      "target": "数据建模"
+    },
+    "components.homeWorkstreamsTable.categoryNames.security-engineering": {
+      "source": "Security engineering",
+      "target": "安全工程"
+    },
+    "components.homeWorkstreamsTable.categoryNames.detection-and-response": {
+      "source": "Detection and response",
+      "target": "检测与响应"
+    },
+    "components.homeWorkstreamsTable.categoryNames.access-control": {
+      "source": "Access control",
+      "target": "访问控制"
+    },
+    "components.homeWorkstreamsTable.categoryNames.compliance": {
+      "source": "Compliance",
+      "target": "合规"
+    },
+    "components.homeWorkstreamsTable.categoryNames.audits": {
+      "source": "Audits",
+      "target": "审计"
+    },
+    "components.homeWorkstreamsTable.categoryNames.privacy": {
+      "source": "Privacy",
+      "target": "隐私"
+    },
+    "components.homeWorkstreamsTable.categoryNames.it": {
+      "source": "IT",
+      "target": "IT"
+    },
+    "components.homeWorkstreamsTable.categoryNames.workplace-it": {
+      "source": "Workplace IT",
+      "target": "办公 IT"
+    },
+    "components.homeWorkstreamsTable.categoryNames.internal-tools": {
+      "source": "Internal tools",
+      "target": "内部工具"
+    },
+    "components.homeWorkstreamsTable.categoryNames.content-marketing": {
+      "source": "Content marketing",
+      "target": "内容营销"
+    },
+    "components.homeWorkstreamsTable.categoryNames.product-marketing": {
+      "source": "Product marketing",
+      "target": "产品营销"
+    },
+    "components.homeWorkstreamsTable.categoryNames.demand-generation": {
+      "source": "Demand generation",
+      "target": "需求增长"
+    },
+    "components.homeWorkstreamsTable.categoryNames.developer-relations": {
+      "source": "Developer relations",
+      "target": "开发者关系"
+    },
+    "components.homeWorkstreamsTable.categoryNames.pipeline": {
+      "source": "Pipeline",
+      "target": "销售漏斗"
+    },
+    "components.homeWorkstreamsTable.categoryNames.solutions-engineering": {
+      "source": "Solutions engineering",
+      "target": "解决方案工程"
+    },
+    "components.homeWorkstreamsTable.categoryNames.revenue-operations": {
+      "source": "Revenue operations",
+      "target": "营收运营"
+    },
+    "components.homeWorkstreamsTable.categoryNames.customer-success": {
+      "source": "Customer success",
+      "target": "客户成功"
+    },
+    "components.homeWorkstreamsTable.categoryNames.account-management": {
+      "source": "Account management",
+      "target": "客户管理"
+    },
+    "components.homeWorkstreamsTable.categoryNames.customer-education": {
+      "source": "Customer education",
+      "target": "客户培训"
+    },
+    "components.homeWorkstreamsTable.categoryNames.strategy": {
+      "source": "Strategy",
+      "target": "战略"
+    },
+    "components.homeWorkstreamsTable.categoryNames.unclassified": {
+      "source": "Unclassified",
+      "target": "未分类"
+    },
+    "components.homeWorkstreamsTable.allMembers": {
+      "source": "All members",
+      "target": "所有成员"
+    },
+    "components.homeWorkstreamsTable.allTopics": {
+      "source": "All topics",
+      "target": "所有主题"
+    },
+    "components.homeWorkstreamsTable.allCategories": {
+      "source": "Search all categories",
+      "target": "搜索所有分类"
+    },
+    "components.inbox.inboxBell.summary.approved": {
+      "source": "Approved · {{summary}}",
+      "target": "已批准 · {{summary}}"
+    },
+    "components.inbox.inboxBell.summary.approvedBy": {
+      "source": "Approved by {{name}} · {{summary}}",
+      "target": "由 {{name}} 批准 · {{summary}}"
+    },
+    "components.inbox.inboxBell.summary.approvedByYou": {
+      "source": "Approved by you · {{summary}}",
+      "target": "由你批准 · {{summary}}"
+    },
+    "components.inbox.inboxBell.summary.approvedByBare": {
+      "source": "Approved by {{name}}",
+      "target": "由 {{name}} 批准"
+    },
+    "components.inbox.inboxBell.summary.approvedByYouBare": {
+      "source": "Approved by you",
+      "target": "由你批准"
+    },
+    "components.inbox.inboxBell.summary.denied": {
+      "source": "Denied · {{summary}}",
+      "target": "已拒绝 · {{summary}}"
+    },
+    "components.inbox.inboxBell.summary.deniedBy": {
+      "source": "Denied by {{name}} · {{summary}}",
+      "target": "由 {{name}} 拒绝 · {{summary}}"
+    },
+    "components.inbox.inboxBell.summary.deniedByYou": {
+      "source": "Denied by you · {{summary}}",
+      "target": "由你拒绝 · {{summary}}"
+    },
+    "components.inbox.inboxBell.summary.deniedBare": {
+      "source": "Denied",
+      "target": "已拒绝"
+    },
+    "components.inbox.inboxBell.summary.deniedByBare": {
+      "source": "Denied by {{name}}",
+      "target": "由 {{name}} 拒绝"
+    },
+    "components.inbox.inboxBell.summary.deniedByYouBare": {
+      "source": "Denied by you",
+      "target": "由你拒绝"
+    },
+    "components.inbox.inboxBell.summary.sentBack": {
+      "source": "Sent back · {{summary}}",
+      "target": "已退回 · {{summary}}"
+    },
+    "components.inbox.inboxBell.summary.sentBackBy": {
+      "source": "Sent back by {{name}} · {{summary}}",
+      "target": "由 {{name}} 退回 · {{summary}}"
+    },
+    "components.inbox.inboxBell.summary.sentBackByYou": {
+      "source": "Sent back by you · {{summary}}",
+      "target": "由你退回 · {{summary}}"
+    },
+    "components.inbox.inboxBell.summary.sentBackBare": {
+      "source": "Sent back",
+      "target": "已退回"
+    },
+    "components.inbox.inboxBell.summary.sentBackByBare": {
+      "source": "Sent back by {{name}}",
+      "target": "由 {{name}} 退回"
+    },
+    "components.inbox.inboxBell.summary.sentBackByYouBare": {
+      "source": "Sent back by you",
+      "target": "由你退回"
+    },
+    "components.inbox.inboxBell.summary.noLongerNeeded": {
+      "source": "No longer needed · {{summary}}",
+      "target": "不再需要 · {{summary}}"
+    },
+    "components.inbox.inboxBell.summary.noLongerNeededBare": {
+      "source": "No longer needed",
+      "target": "不再需要"
+    },
+    "components.inbox.inboxBell.summary.cancelled": {
+      "source": "Cancelled · {{summary}}",
+      "target": "已取消 · {{summary}}"
+    },
+    "components.inbox.inboxBell.summary.timedOut": {
+      "source": "Timed out · {{summary}}",
+      "target": "已超时 · {{summary}}"
+    },
+    "components.settings.newSessionBackgroundPicker.holiday": {
+      "source": "Holiday",
+      "target": "节日"
+    }
+  }
+}

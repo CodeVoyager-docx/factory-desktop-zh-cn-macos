@@ -1,0 +1,21 @@
+# Local runtime data & official app backups (NEVER commit)
+backups/
+upstream/
+dist/
+node_modules/
+*.log
+*.tmp
+*.zh-tmp
+*.restore-tmp
+
+# macOS junk
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Local reports / scratch / personal notes
+untranslated*.json
+missing*.json
+.local/
+更新.md

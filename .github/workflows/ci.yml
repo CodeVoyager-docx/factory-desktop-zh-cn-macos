@@ -1,0 +1,33 @@
+name: macOS CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Syntax & Script Checks
+        run: |
+          npm run check
+          bash -n install.sh update.sh restore.sh status.sh bin/factory-zh
+
+      - name: Run Unit Tests
+        run: npm test
+
+      - name: Test Release Packaging
+        run: |
+          npm run package
+          ls -lh dist/
+          shasum -a 256 -c dist/SHA256SUMS.txt
+        working-directory: .

@@ -1,0 +1,36 @@
+{
+  "name": "factory-desktop-zh-cn-macos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "macOS Simplified Chinese localization & management tool for Factory Desktop (built on hxx344/factory-desktop-zh-cn)",
+  "type": "module",
+  "bin": {
+    "factory-zh": "./bin/factory-zh"
+  },
+  "scripts": {
+    "status": "node lib/mac-patcher.mjs status",
+    "install:zh": "node lib/mac-patcher.mjs install --quit --launch",
+    "update:zh": "node lib/mac-patcher.mjs update --quit --launch",
+    "restore:zh": "node lib/mac-patcher.mjs restore --quit",
+    "check": "node --check lib/mac-patcher.mjs && node --check scripts/package-release.mjs",
+    "test": "node --test test/*.test.mjs",
+    "package": "node scripts/package-release.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "os": [
+    "darwin"
+  ],
+  "keywords": [
+    "factory",
+    "factory-desktop",
+    "droid",
+    "macos",
+    "chinese",
+    "zh-cn",
+    "localization",
+    "i18n"
+  ],
+  "license": "MIT"
+}
